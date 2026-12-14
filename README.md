@@ -44,4 +44,4 @@ PRs are very welcome! :)
 
 ## Credits
 Inspired by [jonathanKingston/merge-windows](https://github.com/jonathanKingston/merge-windows).  
-Icon taken from [ICONFINDER](https://www.iconfinder.com/icons/3669388/call_ic_split_icon).
+Icon taken from [Magnific](https://www.magnific.com/icon/call-split_7249269).
